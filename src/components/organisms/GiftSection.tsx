@@ -65,7 +65,7 @@ export const GiftSection = () => {
               {BANK_ACCOUNT.number}
             </Typography>
             <Typography variant="body2" align="center" sx={styles.letterSpacing}>
-              a/n {BANK_ACCOUNT.name}
+              a.n {BANK_ACCOUNT.name}
             </Typography>
           </Stack>
           <Button

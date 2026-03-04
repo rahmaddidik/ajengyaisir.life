@@ -45,7 +45,7 @@ export const QURAN_REFERENCE = "- QS. Ar-Rum (30):21 -";
 export const BANK_ACCOUNT = {
   bank: "BCA",
   number: "7317318241",
-  name: "a.n Triana Ajeng",
+  name: "Triana Ajeng",
 };
 
 export const GIFT_ADDRESS =
