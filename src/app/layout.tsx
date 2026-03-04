@@ -21,6 +21,24 @@ export const metadata: Metadata = {
     description:
       "You are cordially invited to the wedding of Triana Ajeng Adzkiya & Muhammad Yaisir Alfa Nur Rosyid",
     type: "website",
+    url: "https://ajengyaisir.life",
+    siteName: "Ajeng & Yaisir Wedding",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Ajeng & Yaisir Wedding Invitation",
+      },
+    ],
+    locale: "id_ID",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ajeng & Yaisir Wedding Invitation",
+    description:
+      "You are cordially invited to the wedding of Triana Ajeng Adzkiya & Muhammad Yaisir Alfa Nur Rosyid",
+    images: ["/og-image.jpg"],
   },
 };
 
